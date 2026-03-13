@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Form</title>
+</head>
+<body>
+    <h1>Course Form</h1>
+
+    <form action="/submit-course-info" method="post">
+        <label for="courseID">Course ID:</label>
+        <input type="text" id="courseID" name="courseID" required><br><br>
+
+        <label for="courseName">Name:</label>
+        <input type="text" id="courseName" name="courseName" required><br><br>
+
+        <label for="lecturer">Lecturer:</label>
+        <input type="text" id="lecturer" name="lecturer" required><br><br>
+        
+        <label for="level">Level:</label>
+        <select id="level" name="level" required>
+            <option value="100">100</option>
+            <option value="200">200</option>
+            <option value="300">300</option>
+            <option value="400">400</option>
+            </select><br><br>
+        <label for="startTime">Start Time:</label>
+        <input type="time" id="startTime" name="startTime" required><br><br>
+        <label for="endTime">End Time:</label>
+        <input type="time" id="endTime" name="endTime" required><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</html>
